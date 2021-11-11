@@ -11,3 +11,7 @@ The following tags should be used in all areas.
 <tr><td>project</td><td>project name</td></tr>
 </tbody>
 </table>
+
+<br/><br/>
+
+![](https://raw.githubusercontent.com/team-casual/minecraft/master/docs/naming_convention_example.PNG)
