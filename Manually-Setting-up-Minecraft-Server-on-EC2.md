@@ -24,6 +24,7 @@ Hit `ctrl+x` to save
 `java -Xmx1024M -Xms1024M -jar minecraft_server.1.16.4.jar nogui`
 
 ## Set Inbound rules on the Security Group for the EC2 Instance  
+Minecraft runs on port 25565, so we need to allow inbound connections.  
 <i>this is what my security group inbound rules look like:</i>
   
 ![image](https://user-images.githubusercontent.com/16911902/153958864-373cfdc5-cc99-4c32-846c-6ece1546b1cc.png)
