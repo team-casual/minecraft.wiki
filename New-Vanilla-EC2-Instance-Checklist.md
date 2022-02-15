@@ -1,0 +1,3 @@
+- Java 17 installed
+- FIFO named `minecraft.control` created
+- The files `minecraft.service` and `minecraft.socket` exist in `/etc/systemd/system/`
