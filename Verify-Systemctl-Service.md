@@ -1,1 +1,1 @@
-https://stackoverflow.com/questions/48177558/what-does-failed-to-execute-operation-invalid-argument-mean-when-running-syst
+`sudo systemd-analyze verify yourname.
