@@ -1,0 +1,1 @@
+Adding FiFo Named Pipe to send commands to the service: https://superuser.com/questions/1478601/using-systemds-exec-command-to-pass-commands-to-the-process
