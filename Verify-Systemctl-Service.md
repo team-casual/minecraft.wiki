@@ -1,1 +1,3 @@
-`sudo systemd-analyze verify yourname.
+```
+sudo systemd-analyze verify minecraft.service
+```
