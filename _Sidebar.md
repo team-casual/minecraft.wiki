@@ -7,3 +7,7 @@
   - [[Send Commands to Minecraft.Service]]
   - [[Verify Systemd Service]]
   - [[WINSCP Run SFTP server as sudo]]
+  
+### API Gateway
+  - [[/minecraft]]
+  - [[/minecraft/servers]]
