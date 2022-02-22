@@ -1,7 +1,15 @@
-## Method
+## List Servers
+### Path
+/minecraft/servers
+
+### Method
 GET
-  
-## Example Response
+
+### Lambda Function
+- Name: `team_casual_minecraft_list-servers`
+- Runtime: `Python 3.9`
+
+### Example Response
 ```
 {
 	"running": [
