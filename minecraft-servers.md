@@ -9,6 +9,9 @@ GET
 - Name: `team_casual_minecraft_list-servers`
 - Runtime: `Python 3.9`
 
+### Authentication
+- Custom Authorizer
+
 ### Example Response
 ```
 {
