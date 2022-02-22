@@ -1,3 +1,5 @@
+### [[Home]]
+
 ### How To
   - [[Check if Systemd Service is Enabled]]
   - [[Creating the Minecraft Systemd Service]]
