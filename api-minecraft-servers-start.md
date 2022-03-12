@@ -1,4 +1,7 @@
 ## Start Server
+Starts a Minecraft server (if it's not already running).  
+Waits for the server to start, and posts a Discord message with the public IP once it's running.
+  
 ### Path
 /minecraft/servers/start
 
