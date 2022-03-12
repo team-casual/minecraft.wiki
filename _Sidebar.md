@@ -10,4 +10,4 @@
   
 ### API Gateway
   - [[/minecraft]]
-    - [[/servers|minecraft servers]]
+    - [[/servers|minecraft api - servers]]
