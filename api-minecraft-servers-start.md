@@ -1,4 +1,4 @@
-## List Servers
+## Start Server
 ### Path
 /minecraft/servers/start
 
