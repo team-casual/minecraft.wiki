@@ -21,4 +21,4 @@ GET
 - Custom Authorizer
 
 ### Response
-200 OK if Server was started.
+200 OK if Server was started successfully.
