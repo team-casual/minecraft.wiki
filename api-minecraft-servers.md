@@ -33,6 +33,7 @@ GET
 			"serverType": "string:<vanilla|modded>",
 			"minecraftVersion": "string",
 			"availabilityZone": "string",
+                        "instanceId": "string"
 			"instanceState": "string"
 		}
 	]
