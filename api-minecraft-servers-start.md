@@ -7,7 +7,7 @@ Waits for the server to start, and posts a Discord message with the public IP on
 
 ### Query Params
 ```
-serverName: string
+instanceId: string
 ```
 
 ### Method
