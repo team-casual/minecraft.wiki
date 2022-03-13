@@ -12,3 +12,4 @@
   - [[/minecraft]]
     - [[/servers|api-minecraft-servers]]
       - [[/start|api-minecraft-servers-start]]
+      - [[/stop|api-minecraft-servers-stop]]
